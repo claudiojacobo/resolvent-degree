@@ -8,7 +8,7 @@ This repository is **living, collaborative record** of the best known upper bo
 + **Serve as a reference** for ongoing research.
 
 ## 🤝 How to contribute
-**This repository is a work in progress.** If you have something to share, please consider contributing via pull request or by emailing [Claudio](https://claudiojacobo.com/). We are especially interested in:
+**This repository is a work in progress.** If you have something to share, please consider contributing via pull request or by emailing [Claudio](https://cjgg.me/). We are especially interested in:
 + **Updating the bounds table** with new or refined results.
 + **Improving code consistency and readability** (e.g., style, documentation).
 + **Enhancing results** (e.g., introduce more efficient methods, port to performant languages).
@@ -60,7 +60,7 @@ Listed in alphabetical order:
 + [Pablo Nicolas Christofferson](https://github.com/Pablo-Christofferson)
 + [Jonathan Delgado](https://jdelgado.net)
 + Akash Ganguly
-+ [Claudio Gómez-Gonzáles](https://claudiojacobo.com)
++ [Claudio Gómez-Gonzáles](https://cjgg.me)
 + [Ella Kuriyama](https://github.com/ekuriy)
 + [Yihan Carmen Li](https://github.com/Carmen-owl)
 + [Alexander Sutherland](https://www.alexandersutherland.com)
