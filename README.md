@@ -1,7 +1,7 @@
 # Resolvent degree of finite groups
 ---
 ## 🧭 Main goals
-This repository is **living, collaborative record** of the best known upper bounds on the resolvent degree of finite groups. We aim to:
+This repository is living, collaborative record of the best known upper bounds on the resolvent degree of finite groups. We aim to:
 + **Document progress** across the literature.
 + **Organize a codebase** to verify and reproduce bounds.
 + **Encourage community contributions** to refine or extend results.
@@ -56,10 +56,10 @@ For a much more thorough historical overview, see Appendix B of [Wol2021].
 
 ## 🧑‍💻 Contributors
 Listed in alphabetical order:
-+ Nawal Baydoun
++ [Nawal Baydoun](https://www.math.uci.edu/node/37107)
 + [Pablo Nicolas Christofferson](https://github.com/Pablo-Christofferson)
 + [Jonathan Delgado](https://jdelgado.net)
-+ Akash Ganguly
++ [Akash Ganguly](https://akash-ganguly.github.io/index.html)
 + [Claudio Gómez-Gonzáles](https://cjgg.me)
 + [Ella Kuriyama](https://github.com/ekuriy)
 + [Yihan Carmen Li](https://github.com/Carmen-owl)
